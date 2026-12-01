@@ -93,6 +93,7 @@ DOMAIN-KEYWORD,douyin
 
 
 #直连站点域名
+DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,testipv6.cn
 DOMAIN-SUFFIX,flowercloud.com
